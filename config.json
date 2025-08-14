@@ -1,0 +1,21 @@
+{
+  "initial_file": "C:/Users/user/Desktop/pervichka1.5m.asc",
+  "final_file": "C:/Users/user/Desktop/povtornaya1.5m.asc",
+  "project_level": "61.0",
+  "cell_size": "1.5",
+  "surface_mode": "grid",
+  "agg_mode": "p10",
+  "cover_mode": "intersection",
+  "idw_k": 12,
+  "idw_power": 2.0,
+  "model_one": "C:/Users/user/Desktop/030725.asc",
+  "polygon_file": "C:/Users/user/Desktop/polygon_ordered.txt",
+  "project_level_poly": "61.000",
+  "cell_size_poly": "1",
+  "agg_mode_poly": "mean",
+  "diff_initial": "C:/Users/user/Desktop/030725.asc",
+  "diff_final": "C:/Users/user/Desktop/010825.asc",
+  "diff_polygon": "C:/Users/user/Desktop/polygon_ordered.txt",
+  "cell_size_diff": "1.0",
+  "agg_mode_diff": "mean"
+}
